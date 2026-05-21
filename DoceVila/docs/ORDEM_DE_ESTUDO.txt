@@ -1,0 +1,25 @@
+ORDEM PRÁTICA PARA ESTUDAR O PROJETO
+
+1) Abra src/app/Main.java
+   Entenda onde o programa começa.
+
+2) Abra src/telas/TelaLoginDoces.java
+   Entenda como a tela pega login e senha.
+
+3) Abra src/dao/usuarios/UsuarioDao.java
+   Entenda como o login é conferido no banco.
+
+4) Abra src/dao/conexao/ConexaoBancoDao.java
+   Entenda como o Java conecta no MySQL.
+
+5) Abra src/telas/Tema.java
+   Entenda como o visual laranja foi padronizado.
+
+6) Abra src/telas/Navegacao.java
+   Entenda como o menu abre as telas.
+
+7) Abra src/telas/TelaListaProdutos.java
+   Entenda cadastro, edição, exclusão e pesquisa.
+
+8) Abra src/dao/produto/ProdutoDao.java
+   Entenda INSERT, SELECT, UPDATE e DELETE.
